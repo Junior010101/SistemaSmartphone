@@ -1,6 +1,6 @@
 # 📱 SistemaSmartphone
 
-Sistema desenvolvido em **C#** com foco em modelagem orientada a objetos para representar o comportamento de smartphones e seus diferentes fabricantes. O projeto simula a criação e uso de aparelhos, aplicando conceitos como herança, abstração e polimorfismo.
+O projeto simula a criação e uso de aparelhos, aplicando conceitos como herança, abstração e polimorfismo.
 
 > 📌 O diagrama de classe
 
